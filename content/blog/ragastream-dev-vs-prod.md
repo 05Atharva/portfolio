@@ -2,6 +2,9 @@
 title: "It worked on my laptop: the bug that only existed in production"
 description: "I built RagaStream, a personal Android music app, to learn how to ship an app end to end. Everything worked on my laptop. In the installed APK, music didn't. Here's why."
 date: "2026-12-02"
+cover: "/blog/ragastream-dev-vs-prod/cover.png"
+coverAlt: "Title card reading It worked on my laptop, next to a log panel where calls from a home IP return 200 OK and calls from a shared Render IP return 429 and then 403, above a two-lane diagram comparing the dev setup with the installed APK"
+coverCaption: "Same code, different IP: the dev lane gets a 200, the production lane gets a 429 and then a 403."
 ---
 
 It worked on my laptop. Then I installed the APK on my phone, signed in, opened a playlist and pressed play. Everything worked except the one feature the app exists for. No music.
