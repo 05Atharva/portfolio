@@ -164,6 +164,13 @@
 }
 .article-prose th { background: var(--surface); }
 
+.article-follow {
+  margin-top: clamp(1.8rem, 4vw, 2.6rem);
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+
 .article-end, .article-contact {
   margin-top: clamp(2.7rem, 6vw, 4.5rem);
 }

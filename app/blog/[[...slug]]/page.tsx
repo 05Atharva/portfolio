@@ -113,6 +113,13 @@ function BlogArticle({ post }: { post: Post }) {
           </figure>
         )}
         <div className="article-prose"><ArticleMarkdown body={post.body} /></div>
+        <p className="article-follow">
+          I share experiments and build notes like this on LinkedIn.{' '}
+          <a className="text-link" href={site.linkedin} target="_blank" rel="noreferrer"
+            data-analytics-event="blog_linkedin_click">
+            Follow along on LinkedIn
+          </a>
+        </p>
       </article>
       <section className="article-end" aria-labelledby="read-next-title">
         <h2 id="read-next-title">More writing</h2>
